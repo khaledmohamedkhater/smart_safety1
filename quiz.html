@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اختبر معلوماتك - الأمن الذكي للأطفال</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap');
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to bottom right, #d2e7ff, #fef6c3);
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #4b9ce2;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      border-bottom: 6px solid #fcd34d;
+      border-radius: 0 0 25px 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    nav a {
+      background: #fff;
+      color: #4b9ce2;
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    nav a:hover {
+      background: #4b9ce2;
+      color: white;
+    }
+
+    .quiz-container {
+      max-width: 700px;
+      margin: 3rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .quiz-container h2 {
+      color: #4b9ce2;
+      margin-bottom: 1rem;
+    }
+
+    .question {
+      margin-bottom: 2rem;
+    }
+
+    .question p {
+      font-size: 1.2rem;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .options button {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0;
+      padding: 0.8rem;
+      background: #fcd34d;
+      color: #222;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .options button:hover {
+      background: #ffe58f;
+    }
+
+    #result {
+      margin-top: 1.5rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #4b9ce2;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 2rem;
+      background-color: #4b9ce2;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      padding: 0.8rem 1.6rem;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #3b82f6;
+    }
+
+    footer {
+      background: #4b9ce2;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      border-top: 6px solid #fcd34d;
+      border-radius: 25px 25px 0 0;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🧩 اختبر معلوماتك</h1>
+    <nav>
+       <a href="index.html">الرئيسية</a>
+      <a href="learn.html">تعلم</a>
+      <a href="quiz.html">اختبار</a>
+      <a href="media.html">المعرض</a>
+      <a href="parents.html">نصائح</a>
+      <a href="profile.html">الملف</a>
+      <a href="about.html">عن المشروع</a>
+    </nav>
+  </header>
+
+  <section class="quiz-container">
+    <h2>اختبر معلوماتك عن الأمان الذكي 🎯</h2>
+
+    <div class="question" id="q1">
+      <p>1️⃣ ماذا تفعل إذا أرسل لك شخص غريب رسالة على الإنترنت؟</p>
+      <div class="options">
+        <button onclick="checkAnswer(1, 'a')">أرد عليه وأكلمه</button>
+        <button onclick="checkAnswer(1, 'b')">أتجاهله وأخبر والدي</button>
+        <button onclick="checkAnswer(1, 'c')">أعطيه معلوماتي</button>
+      </div>
+    </div>
+
+    <div class="question" id="q2">
+      <p>2️⃣ عندما تستخدم الهاتف، ما هو التصرف الصحيح؟</p>
+      <div class="options">
+        <button onclick="checkAnswer(2, 'a')">أشارك كلمة السر مع أصدقائي</button>
+        <button onclick="checkAnswer(2, 'b')">أحافظ على سرية كلمتي</button>
+        <button onclick="checkAnswer(2, 'c')">أفتح أي رابط أراه</button>
+      </div>
+    </div>
+
+    <div class="question" id="q3">
+      <p>3️⃣ ماذا تفعل إذا وجدت سلكًا مكشوفًا في المنزل؟</p>
+      <div class="options">
+        <button onclick="checkAnswer(3, 'a')">ألمسه لأجربه</button>
+        <button onclick="checkAnswer(3, 'b')">أتجاهله</button>
+        <button onclick="checkAnswer(3, 'c')">أخبر أحد الكبار فورًا</button>
+      </div>
+    </div>
+
+    <div id="result"></div>
+
+    <a href="index.html" class="back-btn">⬅ العودة للرئيسية</a>
+  </section>
+
+  <footer>
+       <p>© 2025 الأمن الذكي للأطفال | تصميم خالد 💙</p>
+  </footer>
+
+  <script>
+    const answers = {
+      1: 'b',
+      2: 'b',
+      3: 'c'
+    };
+    let score = 0;
+    let answered = 0;
+
+    function checkAnswer(q, ans) {
+      if (answers[q] === ans) {
+        score++;
+      }
+      answered++;
+      document.getElementById('q' + q).style.display = 'none';
+
+      if (answered === 3) {
+        let message = '';
+        if (score === 3) message = '🎉 ممتاز يا بطل! أنت خبير أمان!';
+        else if (score === 2) message = '👍 جيد جدًا! اقتربت من الكمال!';
+        else message = '🙂 حاول مرة أخرى لتتعلم أكثر!';
+
+        document.getElementById('result').innerText = `نتيجتك: ${score}/3 - ${message}`;
+      }
+    }
+  </script>
+</body>
+</html>

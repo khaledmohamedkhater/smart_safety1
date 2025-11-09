@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎬 المعرض - الأمن الذكي للأطفال</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap');
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to bottom right, #d2e7ff, #fef6c3);
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #4b9ce2;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      border-bottom: 6px solid #fcd34d;
+      border-radius: 0 0 25px 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    nav a {
+      background: #fff;
+      color: #4b9ce2;
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    nav a:hover {
+      background: #4b9ce2;
+      color: white;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 3rem 2rem;
+    }
+
+    .media-item {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .media-item:hover {
+      transform: translateY(-8px);
+    }
+
+    .media-item img, .media-item video {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .media-item h3 {
+      color: #4b9ce2;
+      margin-top: 0.8rem;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 2rem auto;
+      background-color: #4b9ce2;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      padding: 0.8rem 1.6rem;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #3b82f6;
+    }
+
+    footer {
+      background: #4b9ce2;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      border-top: 6px solid #fcd34d;
+      border-radius: 25px 25px 0 0;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎬 معرض الأمان الذكي</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="learn.html">تعلم</a>
+      <a href="quiz.html">اختبار</a>
+      <a href="media.html">المعرض</a>
+      <a href="parents.html">نصائح</a>
+      <a href="profile.html">الملف</a>
+      <a href="about.html">عن المشروع</a>
+    </nav>
+  </header>
+
+  <section class="gallery">
+    <div class="media-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/3448/3448663.png" alt="تعلم الأمان">
+      <h3>📘 لا تشارك معلوماتك الشخصية</h3>
+    </div>
+
+    <div class="media-item">
+      <video controls>
+        <source src="vidoe/hello.mp4" type="video/mp4">
+      </video>
+      <h3>🎥 فيديو تعليمي: الأمان على الإنترنت</h3>
+    </div>
+
+    <div class="media-item">
+      <img src="https://cdn-icons-png.flaticon.com/512/6073/6073873.png" alt="الملف">
+      <h3>🧠 فكر قبل أن تضغط على أي رابط</h3>
+    </div>
+
+    <div class="media-item">
+      <video controls>
+        <source src="vidoe/hello1.mp4" type="video/mp4">
+      </video>
+      <h3>🕹️ فيديو: كيف تتعامل مع الغرباء على الإنترنت</h3>
+    </div>
+  </section>
+
+  <a href="index.html" class="back-btn">⬅ العودة للرئيسية</a>
+
+  <footer>
+    <p>© 2025 الأمن الذكي للأطفال | تصميم خالد 💙</p>
+  </footer>
+</body>
+</html>
